@@ -47,6 +47,7 @@ html{overflow-x:hidden}
 }
 
 :focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+html,body{overflow-x:clip}
 .tools-heading h2{font-family:"Space Grotesk";font-size:11px;letter-spacing:.18em;margin:0}
 .tools-intro{max-width:680px;color:var(--muted);font-size:12px;line-height:1.75;margin:0 0 28px}
 .tools-groups{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
@@ -122,4 +123,9 @@ html{overflow-x:hidden}
   .ai-example-grid{grid-template-columns:1fr;gap:12px}
   .ai-example dl>div{grid-template-columns:1fr;gap:4px}
   .orbit-two{right:29px}
+  .hero h1{font-size:clamp(32px,11vw,52px)}
+  .hero h1 span{font-size:clamp(27px,9vw,40px)}
+  .hero-subtitle{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:9px;letter-spacing:.08em}
+  .hero-subtitle i{display:none}
+  .hero-visual{opacity:.14}
 }
