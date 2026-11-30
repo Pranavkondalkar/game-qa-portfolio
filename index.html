@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080b12">
-  <meta name="description" content="Pranav Kondalkar — Senior Game QA Engineer and Release Manager with 8+ years of gaming industry experience.">
+  <meta name="description" content="Pranav Kondalkar — Senior Game QA Engineer and Release Manager with 8+ years of experience in game QA, AI-assisted testing workflows, and release management.">
   <meta property="og:title" content="Pranav Kondalkar | Game QA Engineer">
   <meta property="og:description" content="Breaking games before players do. Game QA, quality leadership, and release management.">
   <meta property="og:type" content="website">
@@ -34,6 +34,7 @@
         <a href="#experience">Experience</a>
         <a href="#work">Work</a>
         <a href="#expertise">Expertise</a>
+        <a href="#ai-workflows">AI QA</a>
         <a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
       </div>
     </nav>
@@ -188,21 +189,27 @@
 
     <section class="tools section" id="tools">
       <div class="container">
-        <div class="tools-heading reveal"><div><span class="section-index">05</span><p>TOOLS & TECHNOLOGIES</p></div></div>
-        <div class="tool-grid reveal">
-          <div class="tool"><span class="tool-logo jira">J</span><b>Jira</b></div>
-          <div class="tool"><span class="tool-logo testrail">T</span><b>TestRail</b></div>
-          <div class="tool"><span class="tool-logo confluence">C</span><b>Confluence</b></div>
-          <div class="tool"><span class="tool-logo jenkins">J</span><b>Jenkins</b></div>
-          <div class="tool"><span class="tool-logo github">GH</span><b>GitHub</b></div>
-          <div class="tool"><span class="tool-logo copilot">✦</span><b>GitHub Copilot</b></div>
-          <div class="tool"><span class="tool-logo unity">U</span><b>Unity</b></div>
-          <div class="tool"><span class="tool-logo phaser">P</span><b>Phaser.js</b></div>
-          <div class="tool"><span class="tool-logo vs">VS</span><b>Visual Studio</b></div>
-          <div class="tool"><span class="tool-logo android">A</span><b>Android Debugging</b></div>
-          <div class="tool"><span class="tool-logo firebase">F</span><b>Firebase</b></div>
-          <div class="tool"><span class="tool-logo xcode">X</span><b>Xcode</b></div>
-          <div class="tool"><span class="tool-logo figma">Fi</span><b>Figma</b></div>
+        <div class="tools-heading reveal">
+          <div><span class="section-index">05</span><h2>TOOLS & TECHNOLOGIES</h2></div>
+        </div>
+        <p class="tools-intro reveal">Tools I use across game QA and development workflows. Claude and Playwright are areas of active exploration.</p>
+        <div class="tools-groups">
+          <section class="tools-group reveal" aria-labelledby="tools-management">
+            <h3 id="tools-management">QA MANAGEMENT</h3>
+            <ul class="tool-tags"><li>Jira</li><li>TestRail</li><li>Confluence</li><li>Jenkins</li><li>GitHub</li></ul>
+          </section>
+          <section class="tools-group reveal" aria-labelledby="tools-game-testing">
+            <h3 id="tools-game-testing">GAME TESTING</h3>
+            <ul class="tool-tags"><li>Unity</li><li>Phaser.js</li><li>Android Debugging</li><li>Firebase</li><li>Xcode</li><li>Figma</li></ul>
+          </section>
+          <section class="tools-group reveal" aria-labelledby="tools-automation">
+            <h3 id="tools-automation">AUTOMATION</h3>
+            <ul class="tool-tags"><li>Playwright <span class="tool-status">Exploring</span></li><li>Visual Studio</li></ul>
+          </section>
+          <section class="tools-group reveal" aria-labelledby="tools-ai">
+            <h3 id="tools-ai">AI-ASSISTED DEVELOPMENT</h3>
+            <ul class="tool-tags"><li>GitHub Copilot</li><li>Claude <span class="tool-status">Exploring</span></li></ul>
+          </section>
         </div>
       </div>
     </section>
@@ -214,10 +221,130 @@
           <h2>THINK LIKE A<br><span>BUG HUNTER.</span></h2>
         </div>
         <div class="case-list">
-          <article class="case-card reveal"><div class="case-number">01</div><div class="case-main"><p>BUBBLE SHOOTER</p><h3>Grid & Collision Detection</h3><span>Validating projectile trajectory, hexagonal grid snapping, and gameplay consistency near edge conditions.</span></div><div class="case-process"><b>QA APPROACH</b><ul><li>Map collision and snap behaviour</li><li>Test boundary and angle edge cases</li><li>Validate across screen sizes</li><li>Compare visual and physics results</li></ul></div></article>
-          <article class="case-card reveal"><div class="case-number">02</div><div class="case-main"><p>MOBILE QUALITY</p><h3>Compatibility & Touch</h3><span>Protecting responsive gameplay across devices, touch systems, layouts, and screen densities.</span></div><div class="case-process"><b>QA APPROACH</b><ul><li>Test touch accuracy and gestures</li><li>Verify UI scaling and readability</li><li>Check device and OS variation</li><li>Confirm gameplay consistency</li></ul></div></article>
-          <article class="case-card reveal"><div class="case-number">03</div><div class="case-main"><p>RELEASE READINESS</p><h3>Build & Validation</h3><span>Using disciplined smoke, regression, and priority models to assess whether a release is safe to ship.</span></div><div class="case-process"><b>QA APPROACH</b><ul><li>Run focused build verification</li><li>Execute smoke and regression suites</li><li>Prioritise critical gameplay risk</li><li>Verify fixes before sign-off</li></ul></div></article>
+          <article class="case-card reveal">
+            <div class="case-number">01</div>
+            <div class="case-main"><p>BUBBLE SHOOTER</p><h3>Grid & Collision Detection</h3><span>Validating projectile trajectory, hexagonal grid snapping, and gameplay consistency near edge conditions.</span></div>
+            <div class="case-process"><b>QA APPROACH</b><ul><li>Map collision and snap behaviour</li><li>Test boundary and angle edge cases</li><li>Validate across screen sizes</li><li>Compare visual and physics results</li></ul></div>
+            <details class="case-detail">
+              <summary>View structured investigation <span aria-hidden="true">+</span></summary>
+              <div class="case-detail-content">
+                <p class="illustrative-label">Illustrative example — this defect is not confirmed in project documentation.</p>
+                <h4>Example defect</h4>
+                <p class="case-quote">“Projectile fails to snap correctly to the hexagonal grid near boundary angles.”</p>
+                <div class="case-detail-grid">
+                  <section><h4>Testing Focus</h4><ul><li>Projectile trajectory validation</li><li>Hexagonal grid alignment</li><li>Collision detection</li><li>Boundary-angle testing</li><li>Screen-size and responsive behaviour</li></ul></section>
+                  <section><h4>Testing Approach</h4><ul><li>Test different projectile angles</li><li>Verify collision boundaries</li><li>Validate grid snapping</li><li>Check behaviour across screen sizes</li><li>Reproduce and document unexpected behaviour</li></ul></section>
+                  <section><h4>Expected Result</h4><p>Projectile should consistently snap to the correct grid position based on collision and grid-alignment rules.</p></section>
+                  <section><h4>Actual Result</h4><p>Incorrect grid alignment occurs under specific boundary conditions.</p></section>
+                </div>
+              </div>
+            </details>
+          </article>
+          <article class="case-card reveal">
+            <div class="case-number">02</div>
+            <div class="case-main"><p>MOBILE QUALITY</p><h3>Compatibility & Touch</h3><span>Protecting responsive gameplay across devices, touch systems, layouts, and screen densities.</span></div>
+            <div class="case-process"><b>QA APPROACH</b><ul><li>Test touch accuracy and gestures</li><li>Verify UI scaling and readability</li><li>Check device and OS variation</li><li>Confirm gameplay consistency</li></ul></div>
+            <details class="case-detail">
+              <summary>View structured testing scope <span aria-hidden="true">+</span></summary>
+              <div class="case-detail-content">
+                <div class="case-detail-grid">
+                  <section><h4>Project Overview</h4><p>Protecting responsive gameplay across devices, touch systems, layouts, and screen densities.</p></section>
+                  <section><h4>Testing Scope</h4><p>Touch accuracy, gestures, UI scaling, readability, device and OS variation, and gameplay consistency.</p></section>
+                  <section><h4>Key Testing Challenges</h4><p>Maintaining a usable, consistent experience across different screen sizes, densities, devices, and operating systems.</p></section>
+                  <section><h4>Testing Approach & Example Scenarios</h4><p>Test touch accuracy and gestures; verify UI scaling and readability; check device and OS variation; confirm gameplay consistency.</p></section>
+                  <section><h4>Findings and Observations</h4><p>This case study describes testing focus only; it does not claim a specific project defect or measured outcome.</p></section>
+                  <section><h4>Skills Demonstrated</h4><p>Compatibility testing, touch testing, responsive UI validation, and gameplay consistency checks.</p></section>
+                </div>
+              </div>
+            </details>
+          </article>
+          <article class="case-card reveal">
+            <div class="case-number">03</div>
+            <div class="case-main"><p>RELEASE READINESS</p><h3>Build & Validation</h3><span>Using disciplined smoke, regression, and priority models to assess whether a release is safe to ship.</span></div>
+            <div class="case-process"><b>QA APPROACH</b><ul><li>Run focused build verification</li><li>Execute smoke and regression suites</li><li>Prioritise critical gameplay risk</li><li>Verify fixes before sign-off</li></ul></div>
+            <details class="case-detail">
+              <summary>View structured testing scope <span aria-hidden="true">+</span></summary>
+              <div class="case-detail-content">
+                <div class="case-detail-grid">
+                  <section><h4>Project Overview</h4><p>Using build validation and risk-focused testing to assess release readiness.</p></section>
+                  <section><h4>Testing Scope</h4><p>Build verification, smoke testing, regression testing, and prioritisation of critical gameplay risk.</p></section>
+                  <section><h4>Key Testing Challenges</h4><p>Choosing appropriate coverage and priority to assess whether a release is ready to ship.</p></section>
+                  <section><h4>Testing Approach & Example Scenarios</h4><p>Run focused build verification; execute smoke and regression suites; prioritise critical gameplay risk; verify fixes before sign-off.</p></section>
+                  <section><h4>Findings and Observations</h4><p>This case study describes a release-readiness approach; it does not claim a specific release outcome or measured result.</p></section>
+                  <section><h4>Skills Demonstrated</h4><p>Build verification, smoke and regression testing, risk prioritisation, and fix validation.</p></section>
+                </div>
+              </div>
+            </details>
+          </article>
         </div>
+      </div>
+    </section>
+
+    <section class="ai-workflows section" id="ai-workflows" aria-labelledby="ai-workflows-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="section-index">07</span><p>AI-ASSISTED TESTING</p></div>
+          <h2 id="ai-workflows-title">AI-POWERED QA<br><span>WORKFLOWS.</span></h2>
+        </div>
+        <p class="ai-subtitle reveal">Making game testing smarter, faster and more efficient.</p>
+        <p class="ai-intro reveal">I actively explore AI-assisted QA solutions to streamline testing processes, improve test coverage, reduce repetitive work and enhance overall QA efficiency. I leverage tools like GitHub Copilot and Claude to experiment with practical AI-powered testing workflows and develop custom QA utilities.</p>
+        <p class="ai-disclaimer reveal">Personal projects and tools currently in development. These are exploratory prototypes, not production-ready tools or verified performance claims.</p>
+
+        <div class="ai-project-grid">
+          <article class="ai-project-card reveal">
+            <div class="ai-project-head"><span class="ai-project-icon" aria-hidden="true">⌁</span><span class="prototype-badge">IN DEVELOPMENT</span></div>
+            <h3>AI Bug Report Generator</h3>
+            <p>Convert simple bug descriptions into structured, professional QA bug reports using AI.</p>
+            <ul><li>Convert plain-language descriptions into structured bug reports</li><li>Generate concise bug titles</li><li>Organise steps to reproduce</li><li>Identify expected and actual results</li><li>Suggest severity and priority for QA review</li></ul>
+          </article>
+          <article class="ai-project-card reveal">
+            <div class="ai-project-head"><span class="ai-project-icon" aria-hidden="true">◈</span><span class="prototype-badge">PROTOTYPE</span></div>
+            <h3>AI Test Case Generator</h3>
+            <p>Generate structured test cases and edge-case scenarios from game feature descriptions.</p>
+            <ul><li>Generate functional test cases</li><li>Identify negative and boundary test scenarios</li><li>Cover gameplay mechanics and feature validation</li><li>Generate structured testing documentation</li></ul>
+          </article>
+          <article class="ai-project-card reveal">
+            <div class="ai-project-head"><span class="ai-project-icon" aria-hidden="true">▤</span><span class="prototype-badge">PROTOTYPE</span></div>
+            <h3>AI Test Plan Generator</h3>
+            <p>Create structured test plans based on game features, requirements and testing scope.</p>
+            <ul><li>Define testing scope</li><li>Generate testing scenarios</li><li>Identify risks and dependencies</li><li>Structure regression and smoke testing activities</li></ul>
+          </article>
+          <article class="ai-project-card reveal">
+            <div class="ai-project-head"><span class="ai-project-icon" aria-hidden="true">⌘</span><span class="prototype-badge">PROTOTYPE · EXPLORING</span></div>
+            <h3>AI-Assisted Test Automation</h3>
+            <p>Exploring AI-assisted automation workflows using Playwright and coding assistants.</p>
+            <ul><li>Explore browser-based game automation</li><li>Generate and improve automation scripts</li><li>Validate UI interactions</li><li>Investigate repetitive testing opportunities</li></ul>
+          </article>
+        </div>
+
+        <section class="ai-demo reveal" aria-labelledby="ai-demo-title">
+          <div class="ai-demo-heading">
+            <div><p class="ai-kicker">FROM REQUIREMENT TO DOCUMENTATION</p><h3 id="ai-demo-title">An AI-assisted QA workflow</h3></div>
+            <span class="prototype-badge">HUMAN QA REVIEW INCLUDED</span>
+          </div>
+          <ol class="workflow-track">
+            <li><span>01</span><b>Feature Description</b></li>
+            <li><span>02</span><b>AI Test Case Generation</b></li>
+            <li><span>03</span><b>QA Review</b></li>
+            <li><span>04</span><b>Test Execution</b></li>
+            <li><span>05</span><b>Bug Report Generation</b></li>
+            <li><span>06</span><b>QA Documentation</b></li>
+          </ol>
+          <div class="ai-example">
+            <p class="illustrative-label">Illustrative demonstration — not a verified production bug.</p>
+            <div class="ai-example-grid">
+              <section><h4>Input</h4><p class="case-quote">“Player cannot complete a level after collecting all required items.”</p></section>
+              <section><h4>AI-assisted output</h4>
+                <dl>
+                  <div><dt>Bug Title</dt><dd>Level completion does not trigger after collecting all required items.</dd></div>
+                  <div><dt>Steps to Reproduce</dt><dd>Start level, collect all required items, reach the completion condition.</dd></div>
+                  <div><dt>Expected Result</dt><dd>Level completion screen should appear.</dd></div>
+                  <div><dt>Actual Result</dt><dd>Player remains in the active gameplay state.</dd></div>
+                </dl>
+              </section>
+            </div>
+          </div>
+        </section>
       </div>
     </section>
 
