@@ -31,6 +31,41 @@ const ctx = canvas.getContext('2d');
 let particles = [];
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+const gameCarousel = document.getElementById('gameCarousel');
+if (gameCarousel) {
+  const gameCards = Array.from(gameCarousel.querySelectorAll('.game-card'));
+  const previousButton = document.getElementById('gameCarouselPrevious');
+  const nextButton = document.getElementById('gameCarouselNext');
+  const position = document.getElementById('gameCarouselPosition');
+  const gameGrid = gameCarousel.querySelector('.game-grid');
+
+  if (gameCards.length && previousButton && nextButton && position && gameGrid) {
+    const updateCarouselControls = () => {
+      const carouselLeft = gameCarousel.getBoundingClientRect().left;
+      const currentIndex = gameCards.findIndex(card => card.getBoundingClientRect().right > carouselLeft + 1);
+      const index = Math.max(0, currentIndex);
+      const maxScroll = gameCarousel.scrollWidth - gameCarousel.clientWidth;
+
+      position.textContent = `${String(index + 1).padStart(2, '0')} / ${gameCards.length}`;
+      position.setAttribute('aria-label', `Game ${index + 1} of ${gameCards.length}`);
+      previousButton.disabled = gameCarousel.scrollLeft <= 1;
+      nextButton.disabled = gameCarousel.scrollLeft >= maxScroll - 1;
+    };
+
+    const scrollCarousel = direction => {
+      const gap = parseFloat(getComputedStyle(gameGrid).columnGap) || 0;
+      const step = gameCards[0].getBoundingClientRect().width + gap;
+      gameCarousel.scrollBy({left: direction * step, behavior: reduceMotion ? 'instant' : 'smooth'});
+    };
+
+    previousButton.addEventListener('click', () => scrollCarousel(-1));
+    nextButton.addEventListener('click', () => scrollCarousel(1));
+    gameCarousel.addEventListener('scroll', () => requestAnimationFrame(updateCarouselControls), {passive:true});
+    window.addEventListener('resize', updateCarouselControls);
+    updateCarouselControls();
+  }
+}
+
 function resizeCanvas() {
   canvas.width = window.innerWidth * devicePixelRatio;
   canvas.height = window.innerHeight * devicePixelRatio;
